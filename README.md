@@ -6,7 +6,7 @@ I'm mostly writing this to practice as I learn Rust, so do not treat it as produ
 
 It is early work in progress, but the plan is to include utilities for:
 
-- Kinematics: computing and describing rotations using various attitude representations (Euler angles, rotation matrices, quaternions, Modified Rodrigues parameters).
+- Kinematics: computing and describing rotations using various attitude representations (Euler angles, rotation matrices, quaternions, Modified Rodrigues parameters). Eventually I'd like to also add orbit propagation.
 - Estimation (TODO): Producing attitude values based on sensor readings. I'll include Triad, QUEST and OLAE probably. I may or may not add an Extended Kalman Filter, depending on whether I have time for it...
 - Control: applying feedback laws to modify the attitude and/or rate to match a desired target. For now I only included basic detumbling, but I'd like to add more controllers with various targeting modes.
 - Simulation: using numerical methods to analyze specific instances of a body rotating based on its kinetics and including a control law. For now we include a basic Runge-Kutta 4 simulator, with implementations for quaternion and MRP based state representations. The simulation accepts a function to define the disturbance torques, but for now we always set this to zero; it'd be great to add some models for drag, magnetic dipole, etc.
